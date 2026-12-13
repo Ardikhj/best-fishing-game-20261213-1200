@@ -1,0 +1,48 @@
+/* Lantern Shoal page shell: the canvas is the game, this only frames it. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101623;
+  color: #e8eef7;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  background:
+    radial-gradient(1200px 500px at 50% -10%, #24344f 0%, #101623 60%);
+}
+
+#lake {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#hintbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  font-size: 14px;
+  color: #a9b8cf;
+}
+
+#hintbar b {
+  color: #ffd98a;
+  font-weight: 600;
+}
